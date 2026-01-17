@@ -32,3 +32,12 @@ first_flask_ml_app/
 ├── scaler.pkl
 
 ```
+
+## 🚀 Live Demo
+👉 https://firstflaskmlapp-env.eba-4jr4gpm2.eu-north-1.elasticbeanstalk.com
+
+
+## ☁️ Deployment
+- Deployed on AWS Elastic Beanstalk
+- EC2 t3.micro (Free Tier)
+- Python 3.11, Nginx, Gunicorn
