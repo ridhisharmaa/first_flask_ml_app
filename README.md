@@ -21,14 +21,14 @@ StandardScaler to make predictions.
 ---
 
 ## 📁 Project Structure
-
+```
 first_flask_ml_app/
+├── templates/
+| └── index.html
 ├── application.py
 ├── requirements.txt
 ├── README.md
-├── models/
-│ ├── ridge.pkl
-│ └── scaler.pkl
-├── templates/
-│ └── index.html
-└── static/
+├── ridge.pkl
+├── scaler.pkl
+
+```
