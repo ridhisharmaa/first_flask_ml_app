@@ -34,7 +34,7 @@ first_flask_ml_app/
 ```
 
 ## 🚀 Live Demo
-👉 https://firstflaskmlapp-env.eba-4jr4gpm2.eu-north-1.elasticbeanstalk.com
+👉 http://firstflaskmlapp-env.eba-4jr4gpm2.eu-north-1.elasticbeanstalk.com
 
 
 ## ☁️ Deployment
